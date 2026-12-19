@@ -15,10 +15,7 @@ dateFormat:
 sidebar:
     emoji:
     subtitle: A blog about software
-    avatar:
-        enabled: true
-        local: true
-        src: img/avatar.png
+    avatar: img/avatar.png
 
 article:
     math: true
